@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Filmler Vadisi</title>
+    <style>
+        body{
+            background-color:orange;
+        }
+        .vadi{
+            text-align:center;
+            width:500px;
+            height:94px;
+            color:yellow;
+            font-size:85px;
+            margin:30px auto;
+        }
+        .genel{
+            width:800px;
+            height:510px;
+            background-color:white;
+            margin:30px auto;
+            padding-top:10px;
+            border-radius:50px;
+        }
+        .baslik{
+            height:50px;
+            text-align:center;
+        }
+        .filmler{
+            width:660px;
+            height:300px;
+            margin:10px auto;
+            background-color:yellow;
+            border-radius:40px;
+            padding:50px 20px;  /*iç boşluk (üst-alt, sağ-sol)*/
+        }
+        .film{
+            width:150px;
+            height:270px;
+            color:white;
+            border-radius:30px;
+            position:absolute;      /*absolute=div'ler yan yana durur, relative=varsayılan, alt alta, fixed=ekrandaki konumu hep sabittir*/
+            font-size:30px;
+            padding:15px;
+            z-index:1;      /*üst üste binecek varlıklar için katsayı (büyük olan üstte olur)*/
+        }
+        .film:hover{
+            width:186px;
+            height:330px;
+            transform:rotate(24deg);    /*24 derece sağa döndürür*/
+            z-index:2;
+            box-shadow:20px 20px 15px orange;   /*gölge (sağ, alt, opaklık, renk) --> sol ve üst için negatif değerler, 0px opaklık=mat*/
+        }
+    </style>
+</head>
+<body>
+    <div class="vadi">Filmler Vadisi</div>
+    <div class="genel">
+        <div class="baslik"><h1>Bir Film Seçin</h1></div>
+        <div class="filmler">
+            <a href="1gladio.html" target="_blank">
+                <div class="film" style="background-image:url('1filmgladio.png'); margin:0px 20px">Kurtlar Vadisi Gladio</div>
+            </a>
+            <a href="1üçbuçuk.html" target="_blank">
+                <div class="film" style="background-image:url('1üçbuçuk.png'); margin:0px 240px">Hababam Sınıfı Üç Buçuk</div>
+            </a>
+            <a href="1testere.html" target="_blank">
+                <div class="film" style="background-image:url('1testere.png'); margin:0px 460px">Testere</div>
+            </a>
+        </div>
+    </div>
+</body>
+</html>
